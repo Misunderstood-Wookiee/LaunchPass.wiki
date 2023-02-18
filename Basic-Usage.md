@@ -1,3 +1,4 @@
+## Controls
 - **Gamepad A** - Confirm Selection.
 - **Gamepad B** - Back, previous screen, close dialogue.
 - **Gamepad X** - Add/Remove title from/to **Play Later** playlist.
