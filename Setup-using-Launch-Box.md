@@ -67,7 +67,7 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
 ![setup_xeniacanary_associated_platforms](https://user-images.githubusercontent.com/22002023/219881327-cc46ba4d-ccc0-4761-b586-fa038f7320ac.png)
 
 
-### Supported Media Types
+## Supported Media Types
  **IMPORTANT!!!** When you import your content, it will ask you to select which media type to download. If you are using LaunchBox just to configure RetroPass, there is no need to download all the media types because RetroPass needs only a subset. It will speed up your setup process and it will make less burden on the LaunchBox database. You only need to check these media types:
   - "Box - Front" 
   - "Screenshot - Game Title"
