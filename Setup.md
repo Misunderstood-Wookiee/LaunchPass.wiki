@@ -1,15 +1,16 @@
 RetroPass can't be configured directly from Xbox because it doesn't have a built-in scraper and doing all the configuration presently on Xbox would be fairly tricky. Instead, RetroPass is made compatible with Emulation Station and Launch Box.
 
 # Setup with Launch Box (Recommended)
-LaunchBox is a preferred option, because it gives the best results when properly set up. 
+LaunchBox is a preferred option because it gives the best results when properly set up. 
 **Mainly:**
- - It has support for multiple title and gameplay screenshots.
+ - It has support for multiple titles and gameplay screenshots.
  - It supports video media.
- - Setup specific core for a game, if needed.
+ - Set up a specific core for a game, if needed.
 
-## Preperations
-1. Install LaunchBox directly to your external storage device (USB Storage) internal storage will **NOT** work.
-2. Setup and configure LaunchBox to work with any of:
+## Installing Launch Box
+Download & Install [Launch Box](https://www.launchbox-app.com/download) directly to your external storage device (USB Storage) internal storage will **NOT** work.
+
+## Configuring Launch Box Emulators
  * RetroArch
  * [RetriX Gold](/Docs/SetupRetriXGold.md)
  * [Dolphin](/Docs/SetupDolphin.md)
