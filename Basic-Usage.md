@@ -6,7 +6,7 @@ If the RetroPass Ultimate configuration file is found and properly configured, t
 Select ![Screenshot 2023-02-19 040436](https://user-images.githubusercontent.com/22002023/219878732-1db27543-a574-4afc-a206-f33ad19fffeb.png) and Confirm (A) then press Back (B). You should see a list of platforms and any found content.
 
 ### Additional Settings
-![Screenshot 2023-02-19 040507](https://user-images.githubusercontent.com/22002023/219878682-81e7014e-9e6c-4074-b0cd-6b8f6966275d.png) **This Deletes all cached thumbnails, but also** **Play Later** **playlist.**
+![Screenshot 2023-02-19 040507](https://user-images.githubusercontent.com/22002023/219878682-81e7014e-9e6c-4074-b0cd-6b8f6966275d.png) **This Deletes all cached thumbnails, but also the `Play Later` playlist.**
 
 ![Screenshot 2023-02-19 040513](https://user-images.githubusercontent.com/22002023/219878879-f4fe1cd1-fbd5-44b5-8ad6-4963028ba08b.png) **Automatically plays a video when content is selected. (Enabled by default)**
 
