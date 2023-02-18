@@ -10,7 +10,10 @@ LaunchBox is a preferred option because it gives the best results when properly 
 ## Installing Launch Box
 Download & Install [Launch Box](https://www.launchbox-app.com/download) directly to your external storage device (USB Storage) internal storage will **NOT** work.
 
-## How to Configure Launch Box Emulators
+## How to Configure/Add Emulators
+![lbaeg01](https://user-images.githubusercontent.com/22002023/219881715-4a4911c3-2d19-4385-8377-a169233b5736.png)
+![lbaeg02](https://user-images.githubusercontent.com/22002023/219881684-22ab167c-5fcf-4fec-b089-aaeaee8e2c5f.png)
+
  ### RetroArch
 
  ### RetriX Gold
