@@ -17,6 +17,7 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
  1. Open LaunchBox
  2. Go to **Tools -> Manage... -> Emulators**
  3. Click **Add** to add an emulator. Don't worry about the Application Path parameter. It's enough to just input RetriX.UWP.exe
+
 ![setup_retrixgold_edit_emulator](https://user-images.githubusercontent.com/22002023/219881086-9c5ed858-6b56-4f8d-bc1c-35367ee6e1a2.png)
 
  
@@ -30,6 +31,7 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
  * dolphin.exe
  * /random_path/dolphin.exe
  * dolphin
+
 ![setup_dolphin_edit_emulator](https://user-images.githubusercontent.com/22002023/219881166-b437dcb0-09e0-4d42-b601-74ea2d42bae0.png)
 
  
@@ -44,6 +46,7 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
  * xbsx2.exe
  * /random_path/xbsx2.exe
  * xbsx2
+
 ![setup_xbsx2_edit_emulator](https://user-images.githubusercontent.com/22002023/219881283-9d54715f-09c1-4fd3-a667-8a9a0b5a5369.png)
 
  
@@ -60,6 +63,7 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
  * /random_path/xeniacanary.exe
  * xenia-canary
  * xeniacanary
+
 ![setup_xeniacanary_edit_emulator](https://user-images.githubusercontent.com/22002023/219881319-42c024cd-3d0a-407d-86ec-5156d49d4648.png)
 
  
@@ -74,3 +78,9 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
   - "Screenshot - Gameplay"
   - "Screenshot - Game Select"
   - "Video"
+
+***
+
+**Example**
+
+![media_types](https://user-images.githubusercontent.com/22002023/219881543-13a6110d-8a62-4511-9947-742eb38cb75b.png)
