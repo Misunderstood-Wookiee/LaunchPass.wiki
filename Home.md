@@ -1,1 +1,1 @@
-Welcome to the RetroPassUltimate wiki!
+# RetroPass Ultimate
