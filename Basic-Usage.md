@@ -17,7 +17,7 @@ Select ![Screenshot 2023-02-19 040436](https://user-images.githubusercontent.com
 - **Gamepad B** - Back, previous screen, close dialogue.
 - **Gamepad X** - Add/Remove title from/to **Play Later** playlist.
 - **Gamepad Y** - Show Search screen.
-- **Gamepad View/Back** - open the Log screen, only in the Settings screen
+- **Gamepad ![lbaeg04](https://user-images.githubusercontent.com/22002023/219881482-3e36b210-a969-47f4-9f32-5837d48e8244.png)/Back (B)** - open the Log screen, only in the Settings screen
 - **Gamepad Menu/Start** - Immediately starts content, works on the Main screen and Collection screen!
 
 `That's all there is to it!`
