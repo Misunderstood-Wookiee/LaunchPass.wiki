@@ -8,7 +8,7 @@ If after installation and setup you don't see your content:
 4. View the log and notice yellow warning and red error log entries.
 5. Log file is also generated in the local RetroPass folder on Xbox.
 
-## Thumbnail Caching
+### Thumbnail Caching
 - RetroPass uses its own thumbnail caching system, so it has explicit control over cached thumbnails and used storage. Native Windows thumbnail caching is **not** used.
 - Cached thumbnails can be deleted by opening **Settings** page and clicking **Delete Cache** button.
 - When front box images are to be shown for the first time, they are first cached into a smaller thumbnail for faster loading later. This means when you access platform collections, image loading will be slower until thumbnails are generated.
