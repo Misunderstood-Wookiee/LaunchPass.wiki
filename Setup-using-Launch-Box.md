@@ -12,10 +12,60 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
 
 ## How to Configure Launch Box Emulators
  ### RetroArch
+
  ### RetriX Gold
+ 1. Open LaunchBox
+ 2. Go to **Tools -> Manage... -> Emulators**
+ 3. Click **Add** to add an emulator. Don't worry about the Application Path parameter. It's enough to just input RetriX.UWP.exe
+![setup_retrixgold_edit_emulator](https://user-images.githubusercontent.com/22002023/219881086-9c5ed858-6b56-4f8d-bc1c-35367ee6e1a2.png)
+
+ 
+ 4. Click **Associated Platforms**, and make sure "Default Emulator" checkbox is checked for platforms that should be started with RetriX Gold. If "Default Emulator" is not checked, then RetroArch is used instead.
+![setup_retrixgold_associated_platforms](https://user-images.githubusercontent.com/22002023/219881094-b67cf5dc-0079-4033-9c83-4d3f575037fd.png)
+
  ### Dolphin
+ 1. Open LaunchBox
+ 2. Go to **Tools -> Manage... -> Emulators**
+ 3. Click **Add** to add an emulator. The application Path doesn't have to point to a real application. It's enough to just input something like:
+ * dolphin.exe
+ * /random_path/dolphin.exe
+ * dolphin
+![setup_dolphin_edit_emulator](https://user-images.githubusercontent.com/22002023/219881166-b437dcb0-09e0-4d42-b601-74ea2d42bae0.png)
+
+ 
+ 4. Click **Associated Platforms**, and make sure "Default Emulator" checkbox is checked for platforms that should be started with Dolphin. If "Default Emulator" is not checked, then RetroArch is used instead.
+![setup_retrixgold_associated_platforms](https://user-images.githubusercontent.com/22002023/219881174-078a7614-cc01-42a1-bfc3-92ab8c6e0a0e.png)
+
+  
  ### XBSX2
+ 1. Open LaunchBox
+ 2. Go to **Tools -> Manage... -> Emulators**
+ 3. Click **Add** to add an emulator. Application Path doesn't have to point to a real application. It's enough to just input something like:
+ * xbsx2.exe
+ * /random_path/xbsx2.exe
+ * xbsx2
+![setup_xbsx2_edit_emulator](https://user-images.githubusercontent.com/22002023/219881283-9d54715f-09c1-4fd3-a667-8a9a0b5a5369.png)
+
+ 
+ 4. Click **Associated Platforms**, and make sure "Default Emulator" checkbox is checked for platforms that should be started with XBSX2. If "Default Emulator" is not checked, then RetroArch is used instead.
+![setup_xbsx2_associated_platforms](https://user-images.githubusercontent.com/22002023/219881296-2e56b6fd-3c9d-4496-8857-770589553d45.png)
+
  ### Xenia Canary
+ 1. Open LaunchBox
+ 2. Go to **Tools -> Manage... -> Emulators**
+ 3. Click **Add** to add an emulator. The application Path doesn't have to point to a real application. It's enough to just input:
+ * xenia-canary.exe
+ * /random_path/xenia-canary.exe
+ * xeniacanary.exe
+ * /random_path/xeniacanary.exe
+ * xenia-canary
+ * xeniacanary
+![setup_xeniacanary_edit_emulator](https://user-images.githubusercontent.com/22002023/219881319-42c024cd-3d0a-407d-86ec-5156d49d4648.png)
+
+ 
+ 4. Click **Associated Platforms**, and make sure "Default Emulator" checkbox is checked for platforms that should be started with Xenia Canary. If "Default Emulator" is not checked, then RetroArch is used instead.
+![setup_xeniacanary_associated_platforms](https://user-images.githubusercontent.com/22002023/219881327-cc46ba4d-ccc0-4761-b586-fa038f7320ac.png)
+
 
 ### Supported Media Types
  **IMPORTANT!!!** When you import your content, it will ask you to select which media type to download. If you are using LaunchBox just to configure RetroPass, there is no need to download all the media types because RetroPass needs only a subset. It will speed up your setup process and it will make less burden on the LaunchBox database. You only need to check these media types:
