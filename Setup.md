@@ -10,13 +10,15 @@ LaunchBox is a preferred option because it gives the best results when properly 
 ## Installing Launch Box
 Download & Install [Launch Box](https://www.launchbox-app.com/download) directly to your external storage device (USB Storage) internal storage will **NOT** work.
 
-## Configuring Launch Box Emulators
- * RetroArch
- * [RetriX Gold](/Docs/SetupRetriXGold.md)
- * [Dolphin](/Docs/SetupDolphin.md)
- * [XBSX2](/Docs/SetupXBSX2.md)
- * [Xenia Canary](/Docs/SetupXeniaCanary.md)
-3. **IMPORTANT!!!** When you import your content, it will ask you to select which media type to download. If you are using LaunchBox just to configure RetroPass, there is no need to download all the media types because RetroPass needs only a subset. It will speed up your setup process and it will make less burden on the LaunchBox database. You only need to check these media types:
+## How to Configure Launch Box Emulators
+ ### RetroArch
+ ### RetriX Gold
+ ### Dolphin
+ ### XBSX2
+ ### Xenia Canary
+
+### Supported Media Types
+ **IMPORTANT!!!** When you import your content, it will ask you to select which media type to download. If you are using LaunchBox just to configure RetroPass, there is no need to download all the media types because RetroPass needs only a subset. It will speed up your setup process and it will make less burden on the LaunchBox database. You only need to check these media types:
   - "Box - Front" 
   - "Screenshot - Game Title"
   - "Screenshot - Gameplay"
@@ -24,7 +26,7 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
   - "Video"
 
 # Using with Emulation Station
-If you do not wish to use LaunchBox, it is also possible to create Emulation Station compatible metadata source.
+If you do not wish to use LaunchBox, it is also possible to create an Emulation Station-compatible metadata source.
 
 1. Setup and configure Emulation Station to work with RetroArch on PC, preferably directly on external storage.
 2. Download all images, descriptions and videos. There are various scrapers that can download assets from various databases and output to Emulation Station gamelist.xml files
