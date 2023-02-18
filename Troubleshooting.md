@@ -1,4 +1,4 @@
-`Make sure to **turn off** logging after troubleshooting, because writing to a log file slows down app performance.`
+`Make sure to turn off logging after troubleshooting, because writing to a log file slows down app performance!.`
 
 ## Installation Issues
 If after installation and setup you don't see your content:
