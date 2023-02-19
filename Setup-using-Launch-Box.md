@@ -10,9 +10,13 @@ LaunchBox is a preferred option because it gives the best results when properly 
 ## Installing Launch Box
 Download & Install [Launch Box](https://www.launchbox-app.com/download) directly to your external storage device (USB Storage) internal storage **DOESN'T** work.
 
+***
+
 ## How to Configure/Add Emulators
 ![lbaeg01](https://user-images.githubusercontent.com/22002023/219881715-4a4911c3-2d19-4385-8377-a169233b5736.png)
 ![lbaeg02](https://user-images.githubusercontent.com/22002023/219881684-22ab167c-5fcf-4fec-b089-aaeaee8e2c5f.png)
+
+***
 
  ### RetroArch
 1. Open LaunchBox
@@ -30,11 +34,11 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
  2. Go to **Tools -> Manage... -> Emulators**
  3. Click **Add** to add an emulator. Don't worry about the Application Path parameter. It's enough to just input `RetriX.UWP.exe`
 
-![setup_retrixgold_edit_emulator](https://user-images.githubusercontent.com/22002023/219881086-9c5ed858-6b56-4f8d-bc1c-35367ee6e1a2.png)
+![setup_retrixgold_edit_emulator](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/setup_retrixgold_edit_emulator.png)
 
  
  4. Click **Associated Platforms**, and make sure "Default Emulator" checkbox is checked for platforms that should be started with RetriX Gold. If "Default Emulator" is not checked, then RetroArch is used instead.
-![setup_retrixgold_associated_platforms](https://user-images.githubusercontent.com/22002023/219881094-b67cf5dc-0079-4033-9c83-4d3f575037fd.png)
+![setup_retrixgold_associated_platforms](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/setup_retrixgold_associated_platforms.png)
 
 ***
 
@@ -46,11 +50,11 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
  * `/random_path/dolphin.exe`
  * `dolphin`
 
-![setup_dolphin_edit_emulator](https://user-images.githubusercontent.com/22002023/219881166-b437dcb0-09e0-4d42-b601-74ea2d42bae0.png)
+![setup_dolphin_edit_emulator](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/setup_dolphin_edit_emulator.png)
 
  
  4. Click **Associated Platforms**, and make sure "Default Emulator" checkbox is checked for platforms that should be started with Dolphin. If "Default Emulator" is not checked, then RetroArch is used instead.
-![setup_retrixgold_associated_platforms](https://user-images.githubusercontent.com/22002023/219881174-078a7614-cc01-42a1-bfc3-92ab8c6e0a0e.png)
+![setup_retrixgold_associated_platforms](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/setup_dolphin_associated_platforms.png)
 
 ***
 
@@ -62,11 +66,11 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
  * `/random_path/xbsx2.exe`
  * `xbsx2`
 
-![setup_xbsx2_edit_emulator](https://user-images.githubusercontent.com/22002023/219881283-9d54715f-09c1-4fd3-a667-8a9a0b5a5369.png)
+![setup_xbsx2_edit_emulator](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/setup_xbsx2_edit_emulator.png)
 
  
  4. Click **Associated Platforms**, and make sure "Default Emulator" checkbox is checked for platforms that should be started with XBSX2. If "Default Emulator" is not checked, then RetroArch is used instead.
-![setup_xbsx2_associated_platforms](https://user-images.githubusercontent.com/22002023/219881296-2e56b6fd-3c9d-4496-8857-770589553d45.png)
+![setup_xbsx2_associated_platforms](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/setup_xbsx2_associated_platforms.png)
 
 ***
 
