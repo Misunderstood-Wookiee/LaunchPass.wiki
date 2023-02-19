@@ -7,7 +7,7 @@
 - If using XBSX2 - version **19-09-2022.** or **higher**
 - If using Xenia Canary - version **1.1.0** or **higher**
 - For a seamless experience, it is recommended to set up a hotkey for quitting RetroArch. When content is started from RetroPass, once the user exits RetroArch either with the hotkey or through the menu, it will immediately return to RetroPass.
-- External storage of any type used for setting up the content library
+- External storage of any type used for setting up the content library.
 - PC/Laptop for setting up the content library
 
 ***
