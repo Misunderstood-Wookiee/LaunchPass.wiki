@@ -7,5 +7,5 @@
 ## Table of Contents
 * [Basic Usage](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Basic-Usage)
 * [Setup using Emulation Station](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-using-Emulation-Station)
-* [Setup using LaunchBox (Recommended Method)](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-using-Launch-Box-(Proffered))
+* [Setup using LaunchBox (Recommended Method)](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-using-Launch-Box-(Preferred))
 * [Troubleshooting Issues](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Troubleshooting)
