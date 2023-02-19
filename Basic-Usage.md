@@ -12,7 +12,7 @@
 
 ***
 ## Preparing the RetroPass.xml
-Download and Copy one of the following XML files to the root of your USB Storage that you intend to use for either LaunchBox or EmulatonStation.
+Download and Copy one of the following XML files to the root of your USB Storage that you intend to use for either [Launch Box](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/LaunchBox/RetroPass.xml) or [Emulation Station](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/EmulationStation/RetroPass.xml).
 
 ***
 
