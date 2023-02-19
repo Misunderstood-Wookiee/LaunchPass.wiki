@@ -2,11 +2,12 @@
 
 ## Installation Issues
 If after installation and setup you don't see your content:
-1. Go to Settings and check **Enable Logging**.
-2. Quit RetroPass and restart it again.
-3. Go to Settings and press View (Back) button on the Xbox gamepad.
-4. View the log and notice yellow warning and red error log entries.
-5. Log file is also generated in the local RetroPass Ultimate folder on Xbox.
+1. Make sure you have a content library setup using either **LaunchBox** or **EmulationStation**.
+2. Go to Settings and check **Enable Logging**.
+3. Quit RetroPass and restart it again.
+4. Go to Settings and press View (Back) button on the Xbox gamepad.
+5. View the log and notice yellow warning and red error log entries.
+6. Log file is also generated in the local RetroPass Ultimate folder on Xbox.
 
 ### Thumbnail Caching
 - RetroPass Ultimate uses its own thumbnail caching system, so it has explicit control over cached thumbnails and used storage. Native Windows thumbnail caching is **not** used.
