@@ -104,4 +104,4 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
 
 **Example**
 
-![media_types](https://user-images.githubusercontent.com/22002023/219881543-13a6110d-8a62-4511-9947-742eb38cb75b.png)
+![media_types](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/media_types.png)
