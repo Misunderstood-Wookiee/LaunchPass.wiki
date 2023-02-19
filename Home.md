@@ -3,3 +3,8 @@
 ### Welcome to the Ultimate Wiki, for RetroPass!
 ***
 
+# Table of Contents
+* [Basic Usage](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Basic-Usage)
+* [Setup using Emulation Station](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-using-Emulation-Station)
+* [Setup using LaunchBox (Recommended Method)](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-using-Launch-Box-(Proffered))
+* [Troubleshooting Issues](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Troubleshooting)
