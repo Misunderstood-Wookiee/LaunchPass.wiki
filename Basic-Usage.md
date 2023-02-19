@@ -6,37 +6,18 @@
 - If using Dolphin - version **1.0.1.** or **higher**
 - If using XBSX2 - version **19-09-2022.** or **higher**
 - If using Xenia Canary - version **1.1.0** or **higher**
-- For a seamless experience, it is recommended to set up a hotkey for quitting RetroArch. When content is started from RetroPass, once the user exits RetroArch either with the hotkey or through the menu, it will immediately return to RetroPass.
+- For a seamless experience, it is recommended to set up a hotkey for quitting RetroArch. When content is started from RetroPass Ultimate, once the user exits RetroArch either with the hotkey or through the menu, it will immediately return to RetroPass Ultimate.
 - External storage of any type used for setting up the content library.
 - PC/Laptop for setting up the content library
 
 ***
+
 ## Preparing the RetroPass.xml
 Download _(Right-Click & Save-As on RetroPass.xml)_ and Copy one of the following XML files to the root of your USB Storage that you intend to set up:
 *  [Launch Box](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/LaunchBox)
-*  [Emulation Station](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/tree/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/EmulationStation).
+*  [Emulation Station](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/tree/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/EmulationStation)
 
 ![Save-as](https://user-images.githubusercontent.com/22002023/219962292-bd2f43b0-23a3-4806-a437-b67d24bfee69.png)
-## Prerequisites
-
-- Xbox developer account and console configured for Developer Mode...
-- If using RetroArch - version **v1.10.1.** or **higher**
-- If using RetriX Gold - version **3.0.19.** or **higher**
-- If using Dolphin - version **1.0.1.** or **higher**
-- If using XBSX2 - version **19-09-2022.** or **higher**
-- If using Xenia Canary - version **1.1.0** or **higher**
-- For a seamless experience, it is recommended to set up a hotkey for quitting RetroArch. When content is started from RetroPass, once the user exits RetroArch either with the hotkey or through the menu, it will immediately return to RetroPass.
-- External storage of any type used for setting up the content library.
-- PC/Laptop for setting up the content library
-
-***
-## Preparing the RetroPass.xml
-Download _(Right-Click & Save-As on RetroPass.xml)_ and Copy one of the following XML files to the root of your USB Storage that you intend to set up:
-Click on either 
-![Save-as](https://user-images.githubusercontent.com/22002023/219962292-bd2f43b0-23a3-4806-a437-b67d24bfee69.png)
-
-
-
 
 ***
 
