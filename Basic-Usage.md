@@ -25,8 +25,7 @@ Download _(Right-Click & Save-As on RetroPass.xml)_ and Copy one of the followin
 If the RetroPass Ultimate configuration file is found and properly configured, the Settings screen is shown:
 ![Screenshot 2023-02-19 040315](https://user-images.githubusercontent.com/22002023/219878598-9697941e-8013-4b38-b3ef-7a753490d87d.png)
 
-
-Select ![Screenshot 2023-02-19 040436](https://user-images.githubusercontent.com/22002023/219878732-1db27543-a574-4afc-a206-f33ad19fffeb.png) and Confirm (A) then press Back (B). You should see a list of platforms and any found content.
+![Screenshot 2023-02-19 040436](https://user-images.githubusercontent.com/22002023/219878732-1db27543-a574-4afc-a206-f33ad19fffeb.png) and Confirm (A) then press Back (B). You should see a list of platforms and any found content.
 
 ### Additional Settings
 ![Screenshot 2023-02-19 040507](https://user-images.githubusercontent.com/22002023/219878682-81e7014e-9e6c-4074-b0cd-6b8f6966275d.png) **This Deletes all cached thumbnails, but also the `Play Later` playlist.**
