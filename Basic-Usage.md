@@ -11,11 +11,12 @@
 - PC/Laptop for setting up the content library
 
 ***
-## Step 1: Preparing the RetroPass.xml
+## Preparing the RetroPass.xml
+Download and Copy one of the following XML files to the root of your USB Storage that you intend to use for either LaunchBox or EmulatonStation.
 
 ***
 
-## Step 2: First Run and Settings
+## First Run and Settings
 If the RetroPass Ultimate configuration file is found and properly configured, the Settings screen is shown:
 ![Screenshot 2023-02-19 040315](https://user-images.githubusercontent.com/22002023/219878598-9697941e-8013-4b38-b3ef-7a753490d87d.png)
 
