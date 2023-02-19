@@ -1,6 +1,6 @@
 RetroPass can't be configured directly from Xbox because it doesn't have a built-in scraper and doing all the configuration presently on Xbox would be fairly tricky. Instead, RetroPass is made compatible with Emulation Station and Launch Box.
 
-# Using Launch Box (Recommended)
+# About
 LaunchBox is a preferred option because it gives the best results when properly set up. 
 **Mainly:**
  - It has support for multiple titles and gameplay screenshots.
