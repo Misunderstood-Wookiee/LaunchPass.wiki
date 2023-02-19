@@ -11,6 +11,11 @@
 - PC/Laptop for setting up the content library
 
 ***
+## Creating your Content Library
+* Setup either [Launch Box](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-using-Launch-Box-(Proffered)) or [Emulation Station](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-using-Emulation-Station)
+* Proceed to the next step below.
+
+***
 
 ## Preparing the RetroPass.xml
 Download _(Right-Click & Save-As on RetroPass.xml)_ and Copy one of the following XML files to the root of your USB Storage that you intend to set up:
