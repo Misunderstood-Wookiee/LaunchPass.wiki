@@ -35,6 +35,8 @@ Select ![Screenshot 2023-02-19 040436](https://user-images.githubusercontent.com
 
 ![Screenshot 2023-02-19 040517](https://user-images.githubusercontent.com/22002023/219878914-f7b63e67-4e17-4336-9b22-efb17ea02b94.png) **Enables logging. See [Troubleshooting](Troubleshooting#installation-issues) section for more info.**
 
+***
+
 ## Controls
 - **Gamepad A** - Confirm Selection.
 - **Gamepad B** - Back, previous screen, close dialogue.
