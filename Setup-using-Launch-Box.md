@@ -15,14 +15,18 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
 ![lbaeg02](https://user-images.githubusercontent.com/22002023/219881684-22ab167c-5fcf-4fec-b089-aaeaee8e2c5f.png)
 
  ### RetroArch
-![Retroaarch Emulator ](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/dev/Docs/setup_retroarch_edit_emulator.png)
+1. Open LaunchBox
+ 2. Go to **Tools -> Manage... -> Emulators**
+ 3. Click **Add** to add an emulator. Don't worry about the Application Path parameter. It's enough to just input `retroarch`
 
-![RetroArch associated Platforms](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/dev/Docs/setup_retroarch_associated_platforms.png)
+![Retroaarch Emulator ](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/setup_retroarch_edit_emulator.png)
+
+![RetroArch associated Platforms](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/setup_retroarch_associated_platforms.png)
 
  ### RetriX Gold
  1. Open LaunchBox
  2. Go to **Tools -> Manage... -> Emulators**
- 3. Click **Add** to add an emulator. Don't worry about the Application Path parameter. It's enough to just input RetriX.UWP.exe
+ 3. Click **Add** to add an emulator. Don't worry about the Application Path parameter. It's enough to just input `RetriX.UWP.exe`
 
 ![setup_retrixgold_edit_emulator](https://user-images.githubusercontent.com/22002023/219881086-9c5ed858-6b56-4f8d-bc1c-35367ee6e1a2.png)
 
@@ -34,9 +38,9 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
  1. Open LaunchBox
  2. Go to **Tools -> Manage... -> Emulators**
  3. Click **Add** to add an emulator. The application Path doesn't have to point to a real application. It's enough to just input something like:
- * dolphin.exe
- * /random_path/dolphin.exe
- * dolphin
+ * `dolphin.exe`
+ * `/random_path/dolphin.exe`
+ * `dolphin`
 
 ![setup_dolphin_edit_emulator](https://user-images.githubusercontent.com/22002023/219881166-b437dcb0-09e0-4d42-b601-74ea2d42bae0.png)
 
