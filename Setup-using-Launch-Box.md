@@ -15,6 +15,9 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
 ![lbaeg02](https://user-images.githubusercontent.com/22002023/219881684-22ab167c-5fcf-4fec-b089-aaeaee8e2c5f.png)
 
  ### RetroArch
+![Retroaarch Emulator ](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/dev/Docs/setup_retroarch_edit_emulator.png)
+
+![RetroArch associated Platforms](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/dev/Docs/setup_retroarch_associated_platforms.png)
 
  ### RetriX Gold
  1. Open LaunchBox
