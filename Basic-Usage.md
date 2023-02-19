@@ -6,13 +6,16 @@
 - If using Dolphin - version **1.0.1.** or **higher**
 - If using XBSX2 - version **19-09-2022.** or **higher**
 - If using Xenia Canary - version **1.1.0** or **higher**
-- For a seamless experience, it is recommended to setup a hotkey for quitting RetroArch. When content is started from RetroPass, once the user exits RetroArch either with the hotkey or through the menu, it will immediately return to RetroPass.
+- For a seamless experience, it is recommended to set up a hotkey for quitting RetroArch. When content is started from RetroPass, once the user exits RetroArch either with the hotkey or through the menu, it will immediately return to RetroPass.
 - External storage of any type used for setting up the content library
 - PC/Laptop for setting up the content library
 
 ***
+## Step 1: Preparing the RetroPass.xml
 
-## First Run and Settings
+***
+
+## Step 2: First Run and Settings
 If the RetroPass Ultimate configuration file is found and properly configured, the Settings screen is shown:
 ![Screenshot 2023-02-19 040315](https://user-images.githubusercontent.com/22002023/219878598-9697941e-8013-4b38-b3ef-7a753490d87d.png)
 
