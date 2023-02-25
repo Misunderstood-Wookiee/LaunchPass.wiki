@@ -85,11 +85,11 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
  * `xenia-canary`
  * `xeniacanary`
 
-![setup_xeniacanary_edit_emulator](https://user-images.githubusercontent.com/22002023/219881319-42c024cd-3d0a-407d-86ec-5156d49d4648.png)
+![setup_xeniacanary_edit_emulator](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/692bd885b0adddf374d6756724edb0fcb13cc703/Docs/Setup_Images/setup_xeniacanary_edit_emulator.png)
 
  
  4. Click **Associated Platforms**, and make sure "Default Emulator" checkbox is checked for platforms that should be started with Xenia Canary. If "Default Emulator" is not checked, then RetroArch is used instead.
-![setup_xeniacanary_associated_platforms](https://user-images.githubusercontent.com/22002023/219881327-cc46ba4d-ccc0-4761-b586-fa038f7320ac.png)
+![setup_xeniacanary_associated_platforms](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/692bd885b0adddf374d6756724edb0fcb13cc703/Docs/Setup_Images/setup_xeniacanary_associated_platforms.png)
 
 
 ## Supported Media Types
