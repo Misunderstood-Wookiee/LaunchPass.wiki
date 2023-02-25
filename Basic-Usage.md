@@ -22,7 +22,7 @@ Download _(Right-Click & Save-As)_ and Copy one of the following XML files to th
 *  [Launch Box](https://raw.githubusercontent.com/Misunderstood-Wookiee/RetroPassUltimate/dev/Docs/LaunchBox/RetroPass.xml)
 *  [Emulation Station](https://raw.githubusercontent.com/Misunderstood-Wookiee/RetroPassUltimate/dev/Docs/EmulationStation/RetroPass.xml)
 
-![Save-as](https://user-images.githubusercontent.com/22002023/219962292-bd2f43b0-23a3-4806-a437-b67d24bfee69.png)
+![Save-as](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/2431fd6f45429f4643aed3f4c6f12509fad1bbf2/Docs/Setup_Images/lbaeg05.png)
 
 ***
 
