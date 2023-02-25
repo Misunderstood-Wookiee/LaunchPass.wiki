@@ -12,7 +12,7 @@
 
 ***
 ## Creating your Content Library
-* Setup either [Launch Box](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-using-Launch-Box-(Proffered)) or [Emulation Station](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-using-Emulation-Station)
+* Setup either [Launch Box](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-using-Launch-Box-(Preferred))  or [Emulation Station](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-using-Emulation-Station)
 * Proceed to the next step below.
 
 ***
