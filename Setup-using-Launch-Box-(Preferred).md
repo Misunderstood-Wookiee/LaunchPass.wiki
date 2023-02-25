@@ -81,7 +81,7 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
  * `xenia-canary.exe`
  * `/random_path/xenia-canary.exe`
  * `xeniacanary.exe`
- * /random_path/xeniacanary.exe
+ * `/random_path/xeniacanary.exe`
  * `xenia-canary`
  * `xeniacanary`
 
