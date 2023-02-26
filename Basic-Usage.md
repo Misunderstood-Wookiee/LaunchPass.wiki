@@ -28,7 +28,7 @@ Download _(Right-Click & Save-As)_ and Copy one of the following XML files to th
 
 ## First Run and Settings
 If the RetroPass Ultimate configuration file is found and properly configured, the Settings screen is shown:
-![Screenshot 2023-02-19 040315](https://user-images.githubusercontent.com/22002023/219878598-9697941e-8013-4b38-b3ef-7a753490d87d.png)
+![Screenshot 2023-02-19 040315](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/0b7ce2fbfb90804a72e3f89115731bb8bea59d06/Docs/settings.gif)
 
 ![Screenshot 2023-02-19 040436](https://user-images.githubusercontent.com/22002023/219878732-1db27543-a574-4afc-a206-f33ad19fffeb.png) and Confirm (A) then press Back (B). You should see a list of platforms and any found content.
 
