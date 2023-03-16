@@ -99,6 +99,8 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
   - "Box - 3D"
   - "Cart"
   - "Disc"
+  - "Clear Logo"
+  - "Fanart - Background"
   - "Screenshot - Game Title"
   - "Screenshot - Gameplay"
   - "Screenshot - Game Select"
@@ -108,4 +110,4 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
 
 **Example**
 
-![media_types](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/media_types.png)
+![media_types](https://github.com/Misunderstood-Wookiee/LaunchPass/blob/059addbc6893c93cc3d186174f98e54299ae06b2/Docs/Setup_Images/media_types.png)
