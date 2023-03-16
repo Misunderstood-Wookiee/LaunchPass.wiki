@@ -97,7 +97,7 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
  **IMPORTANT!!!** When you import your content, it will ask you to select which media type to download. If you are using LaunchBox just to configure RetroPass, there is no need to download all the media types because RetroPass needs only a subset. It will speed up your setup process and it will make less burden on the LaunchBox database. You only need to check these media types:
   - "Box - Front" 
   - "Box - 3D"
-  - "Cart"
+  - "Cart - Front"
   - "Disc"
   - "Clear Logo"
   - "Fanart - Background"
