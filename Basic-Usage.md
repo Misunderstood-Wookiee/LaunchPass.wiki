@@ -12,7 +12,7 @@
 
 ***
 ## Creating your Content Library
-* Setup either [Launch Box](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-Launch-Box)
+* Install & Configure [Launch Box](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-Launch-Box) on your USB storage used on Xbox.
 * Proceed to the next step below.
 
 ***
