@@ -6,7 +6,6 @@
 
 ## Table of Contents
 * [Basic Usage](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Basic-Usage)
-* [Setup using Emulation Station](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-using-Emulation-Station)
-* [Setup using LaunchBox (Recommended Method)](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-using-Launch-Box-(Preferred))
-* [Supported Media Types](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-using-Launch-Box-(Preferred)#supported-media-types)
+* [Configuring LaunchBox](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-LaunchBox)
+* [Supported Media Types](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-LaunchBox#supported-media-types)
 * [Troubleshooting Issues](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Troubleshooting)
