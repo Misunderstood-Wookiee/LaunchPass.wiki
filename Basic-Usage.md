@@ -1,33 +1,24 @@
 ## Prerequisites
 
 - Xbox developer account and console configured for Developer Mode...
-- If using RetroArch - version **v1.10.1.** or **higher**
-- If using RetriX Gold - version **3.0.19.** or **higher**
-- If using Dolphin - version **1.0.1.** or **higher**
 - If using XBSX2 - version **19-09-2022.** or **higher**
 - If using Xenia Canary - version **1.1.0** or **higher**
-- For a seamless experience, it is recommended to set up a hotkey for quitting RetroArch. When content is started from RetroPass Ultimate, once the user exits RetroArch either with the hotkey or through the menu, it will immediately return to RetroPass Ultimate.
+- If using Dolphin - version **1.0.1.** or **higher**
+- If using RetroArch - version **v1.10.1.** or **higher**
+- If using RetriX - version **3.0.19.** or **higher**
+- For a seamless experience, it is recommended to set up a hotkey for quitting RetroArch. When content is started from LaunchPass, once the user exits RetroArch either with the hotkey or through the menu, it will immediately return to LaunchPass.
 - External storage of any type used for setting up the content library.
 - PC/Laptop for setting up the content library
 
 ***
 ## Creating your Content Library
-* Setup either [Launch Box](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-using-Launch-Box-(Preferred))  or [Emulation Station](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-using-Emulation-Station)
+* Setup either [Launch Box](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-Launch-Box)
 * Proceed to the next step below.
 
 ***
 
-## Preparing the RetroPass.xml
-Download _(Right-Click & Save-As)_ and Copy one of the following XML files to the root of your USB Storage that you intend to set up:
-*  [Launch Box](https://raw.githubusercontent.com/Misunderstood-Wookiee/RetroPassUltimate/dev/Docs/LaunchBox/RetroPass.xml)
-*  [Emulation Station](https://raw.githubusercontent.com/Misunderstood-Wookiee/RetroPassUltimate/dev/Docs/EmulationStation/RetroPass.xml)
-
-![Save-as](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/2431fd6f45429f4643aed3f4c6f12509fad1bbf2/Docs/Setup_Images/lbaeg05.png)
-
-***
-
 ## First Run and Settings
-If the RetroPass Ultimate configuration file is found and properly configured, the Settings screen is shown:
+If the LaunchPass.xml configuration is found and properly configured, the Settings screen is shown:
 ![Screenshot 2023-02-19 040315](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/0b7ce2fbfb90804a72e3f89115731bb8bea59d06/Docs/settings.gif)
 
 ![Screenshot 2023-02-19 040436](https://user-images.githubusercontent.com/22002023/219878732-1db27543-a574-4afc-a206-f33ad19fffeb.png) and Confirm (A) then press Back (B). You should see a list of platforms and any found content.
