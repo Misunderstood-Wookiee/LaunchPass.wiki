@@ -29,7 +29,7 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
 
 ***
 
- ### RetriX Gold
+ ### RetriX
  1. Open LaunchBox
  2. Go to **Tools -> Manage... -> Emulators**
  3. Click **Add** to add an emulator. Don't worry about the Application Path parameter. It's enough to just input `RetriX.UWP.exe`
@@ -95,6 +95,9 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
 ## Supported Media Types
  **IMPORTANT!!!** When you import your content, it will ask you to select which media type to download. If you are using LaunchBox just to configure RetroPass, there is no need to download all the media types because RetroPass needs only a subset. It will speed up your setup process and it will make less burden on the LaunchBox database. You only need to check these media types:
   - "Box - Front" 
+  - "Box - 3D"
+  - "Cart"
+  - "Disc"
   - "Screenshot - Game Title"
   - "Screenshot - Gameplay"
   - "Screenshot - Game Select"
