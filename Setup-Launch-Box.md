@@ -2,6 +2,7 @@ RetroPass can't be configured directly from Xbox because it doesn't have a built
 
 # About
 LaunchBox is a preferred option because it gives the best results when properly set up. 
+
 **Mainly:**
  - It has support for multiple titles and gameplay screenshots.
  - It supports video media.
