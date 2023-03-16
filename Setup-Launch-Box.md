@@ -37,7 +37,7 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
 ![setup_retrixgold_edit_emulator](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/setup_retrixgold_edit_emulator.png)
 
  
- 4. Click **Associated Platforms**, and make sure "Default Emulator" checkbox is checked for platforms that should be started with RetriX Gold. If "Default Emulator" is not checked, then RetroArch is used instead.
+ 4. Click **Associated Platforms**, and make sure "Default Emulator" checkbox is checked for platforms that should be started with RetriX. If "Default Emulator" is not checked, then RetroArch is used instead.
 ![setup_retrixgold_associated_platforms](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/setup_retrixgold_associated_platforms.png)
 
 ***
