@@ -3,7 +3,6 @@
 ### Welcome to the LaunchPass User Guide, Your Pass for an easy setup!
 ![](https://media.tenor.com/W7ALf2YfVu4AAAAC/its-on-wikipedia-true.gif)
 ***
-
 ## Table of Contents
 * [Basic Usage](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Basic-Usage)
 * [Configuring Launch Box](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-Launch-Box)
