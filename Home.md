@@ -1,5 +1,5 @@
 
-![retropassultimate](https://user-images.githubusercontent.com/22002023/219877667-b8cca696-776d-4bd2-a1d7-bf4274fd5870.gif)
+![Logo](https://github.com/Misunderstood-Wookiee/LaunchPass/blob/2a0a6b848e963ff16b99f335e61124b1cb8de6f4/Docs/LaunchPass.webp)
 ### Welcome to the Ultimate Wiki, for RetroPass!
 ![](https://media.tenor.com/W7ALf2YfVu4AAAAC/its-on-wikipedia-true.gif)
 ***
