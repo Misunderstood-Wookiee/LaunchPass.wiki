@@ -1,6 +1,6 @@
 
 ![Logo](https://github.com/Misunderstood-Wookiee/LaunchPass/blob/2a0a6b848e963ff16b99f335e61124b1cb8de6f4/Docs/LaunchPass.webp)
-### Welcome to the Ultimate Wiki, for RetroPass!
+### Welcome to the LaunchPass User Guide, Your Pass for an easy setup!
 ![](https://media.tenor.com/W7ALf2YfVu4AAAAC/its-on-wikipedia-true.gif)
 ***
 
