@@ -1,4 +1,4 @@
-![Logo](https://github.com/Misunderstood-Wookiee/LaunchPass/blob/e55c515e3d5e9385093a306142e1ab50302d9f97/Docs/LaunchPass.webp)
+![Logo](https://github.com/Misunderstood-Wookiee/LaunchPass/blob/32a0b4f00d596866b176ec7345c4a73d146cd60a/Docs/LaunchPass.webp)
 ### Welcome to the LaunchPass User Guide, Your Pass for an easy setup!
 ***
 ## Table of Contents
