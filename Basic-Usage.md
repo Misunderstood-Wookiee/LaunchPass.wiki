@@ -19,7 +19,7 @@
 
 ## First Run and Settings
 If the LaunchPass.xml configuration is found and properly configured, the Settings screen is shown:
-![Screenshot 2023-02-19 040315](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/0b7ce2fbfb90804a72e3f89115731bb8bea59d06/Docs/settings.gif)
+![SettingsPic](https://imgur.com/a/81QsdtY)
 
 ![Screenshot 2023-02-19 040436](https://user-images.githubusercontent.com/22002023/219878732-1db27543-a574-4afc-a206-f33ad19fffeb.png) and Confirm (A) then press Back (B). You should see a list of platforms and any found content.
 
