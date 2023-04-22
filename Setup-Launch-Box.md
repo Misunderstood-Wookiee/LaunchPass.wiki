@@ -1,7 +1,6 @@
-RetroPass can't be configured directly from Xbox because it doesn't have a built-in scraper and doing all the configuration presently on Xbox would be fairly tricky. Instead, RetroPass is made compatible with Emulation Station and Launch Box.
+LaunchPass can't be configured directly from Xbox because it doesn't have a built-in scraper and doing all the configuration presently on Xbox would be fairly tricky. Instead, LaunchPass setup is done with Launch Box on a PC/Laptop the meta data collected is then use in LaunchPass.
 
 # About
-LaunchBox is a preferred option because it gives the best results when properly set up. 
 
 **Mainly:**
  - It has support for multiple titles and gameplay screenshots.
@@ -9,7 +8,7 @@ LaunchBox is a preferred option because it gives the best results when properly 
  - Set up a specific core for a game, if needed.
 
 ## Installing Launch Box
-Download & Install [Launch Box](https://www.launchbox-app.com/download) directly to your external storage device (USB Storage) internal storage **DOESN'T** work.
+Download & Install [Launch Box](https://www.launchbox-app.com/download) directly to your external storage device (USB Storage) internal storage **DOESN'T** work. 
 
 ***
 
@@ -30,7 +29,7 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
 
 ***
 
- ### RetriX
+ ### RetriX Gold
  1. Open LaunchBox
  2. Go to **Tools -> Manage... -> Emulators**
  3. Click **Add** to add an emulator. Don't worry about the Application Path parameter. It's enough to just input `RetriX.UWP.exe`
@@ -94,7 +93,7 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
 
 
 ## Supported Media Types
- **IMPORTANT!!!** When you import your content, it will ask you to select which media type to download. If you are using LaunchBox just to configure RetroPass, there is no need to download all the media types because RetroPass needs only a subset. It will speed up your setup process and it will make less burden on the LaunchBox database. You only need to check these media types:
+ **IMPORTANT!!!** When you import your content, it will ask you to select which media type to download. If you are using LaunchBox just to configure LaunchPass, there is no need to download all the media types because LaunchPass needs only a subset. It will speed up your setup process and it will make less burden on the LaunchBox database. You only need to check these media types:
   - "Box - Front" 
   - "Box - 3D"
   - "Cart - Front"
