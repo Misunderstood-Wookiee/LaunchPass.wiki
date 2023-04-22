@@ -8,7 +8,7 @@
 - If using RetriX Gold - version **3.0.19.** or **higher**
 - For a seamless experience, it is recommended to set up a hotkey for quitting RetroArch. When content is started from LaunchPass, once the user exits RetroArch either with the hotkey or through the menu, it will immediately return to LaunchPass, this can be done with XBSX2 also. 
 - External storage of any type used for setting up the content library.
-- PC/Laptop for setting up the content library
+- PC/Laptop for setting up Launchbox to be use fot the content library
 
 ***
 ## Creating your Content Library
