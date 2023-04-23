@@ -19,16 +19,20 @@
 
 ## First Run and Settings
 If the LaunchPass.xml configuration is found and properly configured, the Settings screen is shown:
-![SettingsPic](https://imgur.com/a/81QsdtY)
+![Settings_Image](https://github.com/Misunderstood-Wookiee/LaunchPass/blob/f6d5cf1f14fdb7b5a0bf0f6561316de30a245701/Docs/Setup_Images/Settings.png)
 
-![Screenshot 2023-02-19 040436](https://user-images.githubusercontent.com/22002023/219878732-1db27543-a574-4afc-a206-f33ad19fffeb.png) and Confirm (A) then press Back (B). You should see a list of platforms and any found content.
+![Activate_Button](https://user-images.githubusercontent.com/22002023/219878732-1db27543-a574-4afc-a206-f33ad19fffeb.png) and Confirm (A) then press Back (B). You should see a list of platforms and any found content.
 
 ### Additional Settings
-![Screenshot 2023-02-19 040507](https://user-images.githubusercontent.com/22002023/219878682-81e7014e-9e6c-4074-b0cd-6b8f6966275d.png) **This Deletes all cached thumbnails, but also the `Play Later` playlist.**
+![Cache_Button](https://user-images.githubusercontent.com/22002023/219878682-81e7014e-9e6c-4074-b0cd-6b8f6966275d.png) **This Deletes all cached thumbnails, but also the `Play Later` playlist.**
 
-![Screenshot 2023-02-19 040513](https://user-images.githubusercontent.com/22002023/219878879-f4fe1cd1-fbd5-44b5-8ad6-4963028ba08b.png) **Automatically plays video media if any should exist when content is selected. (Enabled by default)**
+![UserTheme_Buttons](https://github.com/Misunderstood-Wookiee/LaunchPass/blob/f6d5cf1f14fdb7b5a0bf0f6561316de30a245701/Docs/Setup_Images/Customize_Button.png) - Access to all the user theme features.
 
-![Screenshot 2023-02-19 040517](https://user-images.githubusercontent.com/22002023/219878914-f7b63e67-4e17-4336-9b22-efb17ea02b94.png) **Enables logging. See [Troubleshooting](Troubleshooting#installation-issues) section for more info.**
+![PlayMedia_Button](https://github.com/Misunderstood-Wookiee/LaunchPass/blob/f6d5cf1f14fdb7b5a0bf0f6561316de30a245701/Docs/Setup_Images/VideoPlay_Button.png) - **Automatically plays video media if any should exist when content is selected. (Enabled by default)**
+
+![Log_Button](https://github.com/Misunderstood-Wookiee/LaunchPass/blob/f6d5cf1f14fdb7b5a0bf0f6561316de30a245701/Docs/Setup_Images/Log_Button.png) -**Enables logging. See [Troubleshooting](Troubleshooting#installation-issues) section for more info.**
+
+![UserGuide_Button](https://github.com/Misunderstood-Wookiee/LaunchPass/blob/f6d5cf1f14fdb7b5a0bf0f6561316de30a245701/Docs/Setup_Images/UserManual_Button.png) - Opens this very guide! in Microsoft Edge.
 
 ***
 
