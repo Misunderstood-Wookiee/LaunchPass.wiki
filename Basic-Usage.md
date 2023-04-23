@@ -45,3 +45,6 @@ If the LaunchPass.xml configuration is found and properly configured, the Settin
 - **Gamepad Menu/Start** - Immediately starts content, works on the Main screen and Collection screen!
 
 `That's all there is to it!`
+
+## Video Guides
+[USB Layout](https://youtu.be/A5iIXSxbSqQ)
