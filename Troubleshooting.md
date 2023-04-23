@@ -8,6 +8,8 @@ If after installation and setup you don't see your content:
 4. Go to Settings and press View (Back) button on the Xbox gamepad.
 5. View the log and notice yellow warning and red error log entries.
 6. Log file is also generated in the local LaunchPass folder on Xbox.
+7. Sometimes Platforms will not all appear this is likely due to having not sorted your platform list in Launch Box by assigning a Sort ID#
+8. If you remove Background files from USB which are being used by Launch Pass the App may not launch correctly and you will have to delete the LaunchPass folder from USB to fix it (not the most ideal solution but it works)
 
 ### Thumbnail Caching
 - LaunchPass uses its own thumbnail caching system, so it has explicit control over cached thumbnails and used storage. Native Windows thumbnail caching is **not** used.
