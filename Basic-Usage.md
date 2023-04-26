@@ -1,14 +1,15 @@
 ## Prerequisites
 
 - Xbox developer account and console configured for Developer Mode...
-- If using XBSX2 - version **19-09-2022.** or **higher**
-- If using Xenia Canary - version **1.1.0** or **higher**
-- If using Dolphin - version **1.0.1.** or **higher**
-- If using RetroArch - version **v1.10.1.** or **higher**
-- If using RetriX Gold - version **3.0.19.** or **higher**
+- If using [Xenia Canary](https://github.com/SirMangler/xenia/releases) version **1.1.0** or **higher**
+- If using [Dolphin](https://github.com/SirMangler/dolphin/releases) version **1.0.1.** or **higher**
+- If using [PPSSPP](https://github.com/basharast/PPSSPP-UWP-ARM/releases) version **1.14.22** or **higher**
+- If using [XBSX2](https://github.com/TheRhysWyrill/XBSX2/releases) version **19-09-2022.** or **higher**
+- If using [RetroArch](https://www.retroarch.com/?page=platforms) version **v1.10.1.** or **higher**
+- If using [Retrix Gold](https://github.com/basharast/RetrixGold/releases) version **3.0.19.** or **higher**
 - For a seamless experience, it is recommended to set up a hotkey for quitting RetroArch. When content is started from LaunchPass, once the user exits RetroArch either with the hotkey or through the menu, it will immediately return to LaunchPass, this can be done with XBSX2 also. 
 - External storage of any type used for setting up the content library.
-- PC/Laptop for setting up Launchbox to be use fot the content library
+- PC/Laptop for setting up LaunchBox to be use for the content library
 
 ***
 ## Creating your Content Library
