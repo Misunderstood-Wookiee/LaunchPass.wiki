@@ -123,8 +123,8 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
  **IMPORTANT!!!** When you import your content, it will ask you to select which media type to download. If you are using LaunchBox just to configure LaunchPass, there is no need to download all the media types because LaunchPass needs only a subset. It will speed up your setup process and it will make less burden on the LaunchBox database. You only need to check these media types:
   - "Box - Front"  - _Used with Box-2D Type_
   - "Box - 3D"     - _Used with Box-3D Type_
-  - "Cart - Front" - _Used with Cart=Front Type_
-  - "Disc"         - _Used with Cart=Front Type_
+  - "Cart - Front" - _Used with Cart-Front Type_
+  - "Disc"         - _Used with Cart-Front Type_
   - "Clear Logo"   - _Used with Clear Logo Type_
   - "Fanart - Background" - _Used with Fanart-Background Type_
   - "Screenshot - Game Title"
