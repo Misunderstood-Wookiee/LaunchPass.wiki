@@ -1,4 +1,4 @@
-LaunchPass can't be configured directly from Xbox because it doesn't have a built-in scraper and doing all the configuration presently on Xbox would be fairly tricky. Instead, LaunchPass setup is done with Launch Box on a PC/Laptop the meta data collected is then use in LaunchPass.
+LaunchPass can't be configured directly from Xbox because it doesn't have a built-in scraper and doing all the configuration presently on Xbox would be fairly tricky. Instead, LaunchPass setup is done with [LaunchBox](https://www.launchbox-app.com) on a PC/Laptop the meta data collected is then used in LaunchPass.
 
 # About
 
