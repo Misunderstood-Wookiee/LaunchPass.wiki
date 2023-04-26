@@ -16,6 +16,10 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
 ![lbaeg01](https://user-images.githubusercontent.com/22002023/219881715-4a4911c3-2d19-4385-8377-a169233b5736.png)
 ![lbaeg02](https://user-images.githubusercontent.com/22002023/219881684-22ab167c-5fcf-4fec-b089-aaeaee8e2c5f.png)
 
+**Example Setup**
+
+![Example Emulator Setup](https://github.com/Misunderstood-Wookiee/LaunchPass/blob/bc6183fd35410ff5e0602af02426a67f8434f150/Docs/Setup_Images/lbaeg03..png)
+
 ***
 
  ### RetroArch
@@ -125,12 +129,11 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
   - "Screenshot - Game Select"
   - "Video"
 
-***
-
 **Example**
 
 ![media_types](https://github.com/Misunderstood-Wookiee/LaunchPass/blob/059addbc6893c93cc3d186174f98e54299ae06b2/Docs/Setup_Images/media_types.png)
 
+***
 
 ## Video Guides
 * [Compliation Playlist of Launch Box Guides](https://www.youtube.com/playlist?list=PLdwb2Px8fsAAFMVIDCOLc1xr6Dzwqh4Xg)
