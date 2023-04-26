@@ -38,6 +38,7 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
 
  
  4. Click **Associated Platforms**, and make sure "Default Emulator" checkbox is checked for platforms that should be started with RetriX. If "Default Emulator" is not checked, then RetroArch is used instead.
+
 ![setup_retrixgold_associated_platforms](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/setup_retrixgold_associated_platforms.png)
 
 ***
@@ -54,6 +55,7 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
 
  
  4. Click **Associated Platforms**, and make sure "Default Emulator" checkbox is checked for platforms that should be started with Dolphin. If "Default Emulator" is not checked, then RetroArch is used instead.
+
 ![setup_retrixgold_associated_platforms](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/setup_dolphin_associated_platforms.png)
 
 ***
@@ -70,6 +72,7 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
 
  
  4. Click **Associated Platforms**, and make sure "Default Emulator" checkbox is checked for platforms that should be started with XBSX2. If "Default Emulator" is not checked, then RetroArch is used instead.
+
 ![setup_xbsx2_associated_platforms](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/setup_xbsx2_associated_platforms.png)
 
 ***
@@ -89,8 +92,25 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
 
  
  4. Click **Associated Platforms**, and make sure "Default Emulator" checkbox is checked for platforms that should be started with Xenia Canary. If "Default Emulator" is not checked, then RetroArch is used instead.
+
 ![setup_xeniacanary_associated_platforms](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/692bd885b0adddf374d6756724edb0fcb13cc703/Docs/Setup_Images/setup_xeniacanary_associated_platforms.png)
 
+***
+
+### PPSSPP
+ 1. Open LaunchBox
+ 2. Go to **Tools -> Manage... -> Emulators**
+ 3. Click **Add** to add an emulator. The application Path doesn't have to point to a real application. It's enough to just input:
+ * `ppsspp.exe`
+
+![setup_ppsspp_edit_emulator](https://github.com/Misunderstood-Wookiee/LaunchPass/blob/bc6183fd35410ff5e0602af02426a67f8434f150/Docs/Setup_Images/setup_ppsspp_edit_emulator.jpg)
+
+ 
+ 4. Click **Associated Platforms**, and make sure "Default Emulator" checkbox is checked for platforms that should be started with PPSSPP. If "Default Emulator" is not checked, then RetroArch is used instead.
+
+![setup_ppsspp_associated_platforms](https://github.com/Misunderstood-Wookiee/LaunchPass/blob/bc6183fd35410ff5e0602af02426a67f8434f150/Docs/Setup_Images/setup_ppsspp_associated_platforms.jpg)
+
+***
 
 ## Supported Media Types
  **IMPORTANT!!!** When you import your content, it will ask you to select which media type to download. If you are using LaunchBox just to configure LaunchPass, there is no need to download all the media types because LaunchPass needs only a subset. It will speed up your setup process and it will make less burden on the LaunchBox database. You only need to check these media types:
