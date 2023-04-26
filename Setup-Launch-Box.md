@@ -1,10 +1,13 @@
-LaunchPass can't be configured directly from Xbox because it doesn't have a built-in scraper and doing all the configuration presently on Xbox would be fairly tricky. Instead, LaunchPass setup is done with [LaunchBox](https://www.launchbox-app.com) on a PC/Laptop the meta data collected is then used in LaunchPass.
+LaunchPass can't be configured directly from Xbox because it doesn't have a built-in scraper and doing all the configuration presently on Xbox would be fairly tricky. Instead, LaunchPass setup is done with [LaunchBox](https://www.launchbox-app.com) on a PC/Laptop the metadata collected is then used in LaunchPass.
 
 # About
 
 **Mainly:**
  - It has support for multiple titles and gameplay screenshots.
  - It supports video media.
+ - It can sort your game titles & platforms
+ - Scrape box art & screenshots
+ - Manage the info about your games to be displayed.
  - Set up a specific core for a game, if needed.
 
 ## Installing Launch Box
