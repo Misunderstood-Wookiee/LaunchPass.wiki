@@ -11,7 +11,7 @@ LaunchPass can't be configured directly from Xbox because it doesn't have a buil
  - Set up a specific core for a game, if needed.
 
 ## Installing Launch Box
-Download & Install [Launch Box](https://www.launchbox-app.com/download) directly to your external storage device (USB Storage) internal storage **DOESN'T** work. 
+Download & Install [Launch Box](https://www.launchbox-app.com/download) directly to your external storage device intended to be used on the Xbox (USB Storage) internal storage **DOESN'T** work. 
 
 ***
 
