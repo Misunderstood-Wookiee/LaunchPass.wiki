@@ -19,11 +19,14 @@ If you have come from RetroPass and have an existing LaunchBox setup, continue t
 
 ***
 
-## First Run and Settings
+## First Run & Settings
 If the LaunchPass.xml configuration is found and properly configured, the Settings screen is shown:
 ![Settings_Image](https://github.com/Misunderstood-Wookiee/LaunchPass/blob/f6d5cf1f14fdb7b5a0bf0f6561316de30a245701/Docs/Setup_Images/Settings.png)
 
 ![Activate_Button](https://user-images.githubusercontent.com/22002023/219878732-1db27543-a574-4afc-a206-f33ad19fffeb.png) and Confirm (A) then press Back (B). You should see a list of platforms and any found content.
+
+
+***
 
 ### Additional Settings
 ![Cache_Button](https://user-images.githubusercontent.com/22002023/219878682-81e7014e-9e6c-4074-b0cd-6b8f6966275d.png) **This Deletes all cached thumbnails, but also the `Play Later` playlist.**
