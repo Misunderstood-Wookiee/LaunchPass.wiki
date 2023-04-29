@@ -5,4 +5,5 @@
 * [Basic Usage](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Basic-Usage)
 * [Configuring Launch Box](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-Launch-Box)
 * [Supported Media Types](https://github.com/Misunderstood-Wookiee/LaunchPass/wiki/Setup-Launch-Box#supported-media-types)
+* [Video Guides](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Video Guides)
 * [Troubleshooting Issues](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Troubleshooting)
