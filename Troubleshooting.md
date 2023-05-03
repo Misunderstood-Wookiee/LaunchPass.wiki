@@ -11,7 +11,8 @@ If after installation and setup you don't see your content:
 7. If Platforms will not all appear this may be due to having not sorted your platform list in Launch Box by assigning a Sort # to each platform in the order wished to display them, however, this is not strictly required for normal operation.
 
 ## LaunchPass Won't Start/Hangs at LaunchPass Boot Image
-*  If you remove Background/font files from USB which are being used by LaunchPass in the current config file the App may not launch correctly and you will have to delete the LaunchPass folder from USB to fix it (not the most ideal solution but it works), you can also try re-naming the filenames in the config XML file.
+This has been designed to auto-recover from such faults, by generating a new XML using the default files + re-adding the default files.
+*  If you remove Background/font files from USB which are being used by LaunchPass in the current config file the App may still hang on rare occasions you will have to delete the LaunchPass folder from USB to fix it, you can also try re-naming the filenames in the config XML filet to a background/font's that do exist.
 
 ### Thumbnail Caching
 - LaunchPass uses its own thumbnail caching system, so it has explicit control over cached thumbnails and used storage. Native Windows thumbnail caching is **not** used.
