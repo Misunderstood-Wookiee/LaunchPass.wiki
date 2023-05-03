@@ -8,7 +8,7 @@ If after installation and setup you don't see your content:
 4. Go to Settings and press View (Back) button on the Xbox gamepad.
 5. View the log and notice yellow warning and red error log entries.
 6. Log file is also generated in the local LaunchPass folder on Xbox.
-7. Sometimes Platforms will not all appear this is likely due to having not sorted your platform list in Launch Box by assigning a Sort # to each platform in the order wished to display them.
+7. If Platforms will not all appear this may be due to having not sorted your platform list in Launch Box by assigning a Sort # to each platform in the order wished to display them, however, this is not strictly required for normal operation.
 
 ## LaunchPass Won't Start/Hangs at LaunchPass Boot Image
 *  If you remove Background/font files from USB which are being used by LaunchPass in the current config file the App may not launch correctly and you will have to delete the LaunchPass folder from USB to fix it (not the most ideal solution but it works), you can also try re-naming the filenames in the config XML file.
