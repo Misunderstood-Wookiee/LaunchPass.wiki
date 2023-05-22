@@ -13,7 +13,7 @@
 
 ***
 ## Set up your Games Library
-* Install & Set Up [Launch Box](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-Launch-Box) on the USB Device you use for Rom`s on Xbox.
+* Install & Set Up [LaunchBox](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-LaunchBox) on the USB Device you use for Rom`s on Xbox.
 
 ***
 
