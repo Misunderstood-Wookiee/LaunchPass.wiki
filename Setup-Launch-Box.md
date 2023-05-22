@@ -1,4 +1,4 @@
-LaunchPass can't be configured directly from Xbox because it doesn't have a built-in scraper and doing all the configuration presently on Xbox would be fairly tricky. Instead, LaunchPass setup is done with [LaunchBox](https://www.launchbox-app.com) on a PC/Laptop the metadata collected is then used in LaunchPass.
+LaunchPass setup is done with [LaunchBox](https://www.launchbox-app.com) on a PC/Laptop the Images, Videos and game data collected is then used in LaunchPass.
 
 # About
 
@@ -67,7 +67,7 @@ Download & Install [Launch Box](https://www.launchbox-app.com/download) directly
 
 ***
 
- ### XBSX2
+ ### XBSX2.0
  1. Open LaunchBox
  2. Go to **Tools -> Manage... -> Emulators**
  3. Click **Add** to add an emulator. The application Path doesn't have to point to a real application. It's enough to just input something like:
