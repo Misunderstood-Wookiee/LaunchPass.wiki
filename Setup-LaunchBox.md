@@ -1,12 +1,13 @@
+**About**
+
 Setup for LaunchPass is done with [LaunchBox](https://www.launchbox-app.com) using a PC or Laptop the Images, Videos and game data collected is then used in LaunchPass.
 
-# About
-
-**Mainly:**
- - It has support for multiple titles and gameplay screenshots.
+**LaunchBox**
+ - Has support for multiple titles and gameplay screenshots.
  - It supports video media.
+ - Supports Emumovies.
  - It can sort your game titles & platforms
- - Scrape box art & screenshots
+ - Scrape box art & screenshots.
  - Manage the info about your games to be displayed.
  - Set up a specific core for a game, if needed.
 
