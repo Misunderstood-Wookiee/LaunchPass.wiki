@@ -1,4 +1,4 @@
-LaunchPass setup is done with [LaunchBox](https://www.launchbox-app.com) on a PC/Laptop the Images, Videos and game data collected is then used in LaunchPass.
+Setup for LaunchPass is done with [LaunchBox](https://www.launchbox-app.com) using a PC or Laptop the Images, Videos and game data collected is then used in LaunchPass.
 
 # About
 
