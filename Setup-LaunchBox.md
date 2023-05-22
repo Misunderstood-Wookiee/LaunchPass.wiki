@@ -10,8 +10,8 @@ Setup for LaunchPass is done with [LaunchBox](https://www.launchbox-app.com) usi
  - Manage the info about your games to be displayed.
  - Set up a specific core for a game, if needed.
 
-## Installing Launch Box
-Download & Install [Launch Box](https://www.launchbox-app.com/download) directly to your external storage device intended to be used on the Xbox (USB Storage) internal storage **DOESN'T** work. 
+## Installing LaunchBox
+Download & Install [LaunchBox](https://www.launchbox-app.com/download) directly to your external storage device intended to be used on the Xbox (USB Storage) internal storage **DOESN'T** work. 
 
 ***
 
