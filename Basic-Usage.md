@@ -12,10 +12,8 @@
 - PC/Laptop for setting up LaunchBox to be use for the content library
 
 ***
-## Creating your Content Library
-If you have come from RetroPass and have an existing LaunchBox setup, continue to the next steps _(First Run and Settings)_ as this is not relevant for you. If you are new then let's get your content setup.
-* Install & Configure [Launch Box](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-Launch-Box) on your USB storage used on Xbox.
-* Proceed to the next step below.
+## Set up your Games Library
+* Install & Set Up [Launch Box](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-Launch-Box) on the USB Device you use for Rom`s on Xbox.
 
 ***
 
