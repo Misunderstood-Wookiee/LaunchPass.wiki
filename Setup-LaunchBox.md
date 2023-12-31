@@ -41,7 +41,7 @@ Optionally, if you need to set up a different core for a game, go to Launchbox, 
 
 ![image](https://github.com/Misunderstood-Wookiee/LaunchPass/assets/61921129/780fdf85-12c3-48fa-b896-78d01230ad6c)
 
-For seamless experience, it is recommended to setup a hotkey for quitting RetroArch. When content is started from RetroPass, once user exits RetroArch either with the hotkey or through the menu, it will immediately return to RetroPass.
+For seamless experience, it is recommended to setup a hotkey for quitting RetroArch. When content is started from LaunchPass, once user exits RetroArch either with the hotkey or through the menu, it will immediately return to LaunchPass.
 
 ![image](https://github.com/Misunderstood-Wookiee/LaunchPass/assets/61921129/f736bfbf-4be0-46b6-8739-e300e6d85bd2)
 
