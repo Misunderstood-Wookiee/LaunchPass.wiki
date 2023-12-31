@@ -33,7 +33,14 @@ Download & Install [LaunchBox](https://www.launchbox-app.com/download) directly 
 
 ![Retroaarch Emulator ](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/setup_retroarch_edit_emulator.png)
 
+Click Associated Platforms, and make sure "Default Emulator" checkbox is checked for platforms which should be started with Retroarch.
+
 ![RetroArch associated Platforms](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/setup_retroarch_associated_platforms.png)
+
+Optionally, if you need to set up a different core for a game, go to Launchbox, select the game, open "Edit Metadata/Media" and modify command line under Emulation.
+
+![image](https://github.com/Misunderstood-Wookiee/LaunchPass/assets/61921129/780fdf85-12c3-48fa-b896-78d01230ad6c)
+
 
 ***
 
