@@ -6,7 +6,7 @@ Setup for LaunchPass is done with [LaunchBox](https://www.launchbox-app.com) usi
  - Has support for multiple titles and gameplay screenshots.
  - It supports video media.
  - Supports Emumovies.
- - It can sort your game titles & platforms
+ - It can sort your game titles, playlists & platforms
  - Scrape box art & screenshots.
  - Manage the info about your games to be displayed.
  - Set up a specific core for a game, if needed.
@@ -31,7 +31,7 @@ Download & Install [LaunchBox](https://www.launchbox-app.com/download) directly 
  2. Go to **Tools -> Manage... -> Emulators**
  3. Click **Add** to add an emulator. Don't worry about the Application Path parameter. It's enough to just input `retroarch`
 
-![Retroaarch Emulator ](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/setup_retroarch_edit_emulator.png)
+![Retroarch Emulator ](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/blob/a275685d553ffe6496cf2fd595fa592ce5ea86b2/Docs/Setup_Images/setup_retroarch_edit_emulator.png)
 
 Click Associated Platforms, and make sure "Default Emulator" checkbox is checked for platforms which should be started with Retroarch.
 
@@ -41,7 +41,7 @@ Optionally, if you need to set up a different core for a game, go to Launchbox, 
 
 ![image](https://github.com/Misunderstood-Wookiee/LaunchPass/assets/61921129/780fdf85-12c3-48fa-b896-78d01230ad6c)
 
-For seamless experience, it is recommended to setup a hotkey for quitting RetroArch. When content is started from LaunchPass, once user exits RetroArch either with the hotkey or through the menu, it will immediately return to LaunchPass.
+For seamless experience, it is recommended to setup a hotkey for quitting RetroArch. When content is started from LaunchPass, once user exits RetroArch either with the hotkey or through the menu, it will immediately return to LaunchPass, make sure LaunchPass is set as a app not a game for the return to LaunchPass feature work correctly. 
 
 ![image](https://github.com/Misunderstood-Wookiee/LaunchPass/assets/61921129/f736bfbf-4be0-46b6-8739-e300e6d85bd2)
 
