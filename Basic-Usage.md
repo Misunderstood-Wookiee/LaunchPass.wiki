@@ -5,7 +5,7 @@
 - If using [Dolphin](https://github.com/SirMangler/dolphin/releases) version **1.0.1.** or **higher**
 - If using [PPSSPP](https://github.com/basharast/PPSSPP-UWP-ARM/releases) version **1.14.22** or **higher**
 - If using [XBSX2.0](https://github.com/SirMangler/pcsx2/releases) version **2.0.1** or **higher**
-- If using [RetroArch](https://www.retroarch.com/?page=platforms) version **v1.10.1.** or **higher**
+- If using [RetroArch](https://www.retroarch.com/?page=platforms) version **v1.10.1.** or **higher** _(Including Mesa RetroArch Builds)_
 - If using [Retrix Gold](https://github.com/basharast/RetrixGold/releases) version **3.0.19.** or **higher**
 - For a seamless experience, it is recommended to set up a hotkey for quitting RetroArch. When content is started from LaunchPass, once the user exits RetroArch either with the hotkey or through the menu, it will immediately return to LaunchPass, this can be done with XBSX2 also. 
 - External storage of any type used for setting up the content library.
