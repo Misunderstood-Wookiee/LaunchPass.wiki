@@ -25,6 +25,7 @@ _This specifically applies to total titles while displaying the full collection 
 ## Platform/Playlist Won't Display
 _Here are some things to try._
 * Adding a _Sort Title: #_. 
+
 Edit each your platforms and assign a _Sort Title:_ # (number), the numerical value here will be the order in-which they are displayed. 
 <img src="https://github.com/Misunderstood-Wookiee/LaunchPass/assets/22002023/a4fd56ff-61a5-4fb1-b61c-35d72fd32906" width="650">
 <img src="https://github.com/Misunderstood-Wookiee/LaunchPass/assets/22002023/e2761218-7298-40ab-9170-39d91ec1b86d" width="650">
@@ -36,11 +37,11 @@ Edit each your platforms and assign a _Sort Title:_ # (number), the numerical va
 ### Platform
 To do this edit the platform or playlist and make sure to include it into a parent.
 
-<img src="https://github.com/Misunderstood-Wookiee/LaunchPass/assets/22002023/b38faac9-3a1a-4bba-8428-86951ee446ca" width="650">
+<img src="https://github.com/Misunderstood-Wookiee/LaunchPass/assets/22002023/b38faac9-3a1a-4bba-8428-86951ee446ca" width="500">
 
 ### Playlist
 To do this edit the platform or playlist and make sure to include it into a parent, and include playlist with platforms is checked.
 
-<img src="https://github.com/Misunderstood-Wookiee/LaunchPass/assets/22002023/4b8cbb30-cdd3-427d-b604-cebbd0345854" width="650">
-<img src="https://github.com/Misunderstood-Wookiee/LaunchPass/assets/22002023/7b51ad7c-3c3b-4632-8848-42a75440e690" width="650">
+<img src="https://github.com/Misunderstood-Wookiee/LaunchPass/assets/22002023/4b8cbb30-cdd3-427d-b604-cebbd0345854" width="500">
+<img src="https://github.com/Misunderstood-Wookiee/LaunchPass/assets/22002023/7b51ad7c-3c3b-4632-8848-42a75440e690" width="500">
 
