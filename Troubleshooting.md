@@ -24,15 +24,13 @@ _This specifically applies to total titles while displaying the full collection 
 
 ## Platform/Playlist Won't Display
 _Here are some things to try._
+* Make sure you are indeed displaying the platform/playlist.
 * Adding a _Sort Title: #_. 
 
 Edit each your platforms and assign a _Sort Title:_ # (number), the numerical value here will be the order in-which they are displayed.
  
 <img src="https://github.com/Misunderstood-Wookiee/LaunchPass/assets/22002023/a4fd56ff-61a5-4fb1-b61c-35d72fd32906" width="650">
 <img src="https://github.com/Misunderstood-Wookiee/LaunchPass/assets/22002023/e2761218-7298-40ab-9170-39d91ec1b86d" width="650">
-
-
-* Make sure you are indeed displaying the platform/playlist.
 
 ### Platform
 To do this edit the platform and make sure to include it into a parent.
