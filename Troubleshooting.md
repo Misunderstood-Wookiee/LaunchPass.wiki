@@ -1,26 +1,10 @@
-`Make sure to turn off logging after troubleshooting, because writing to a log file slows down app performance!`
 
-## General Installation Issues
+## General Troubleshooting Issues
 If after installation and setup you don't see your content:
-1. Make sure you have a content library setup using **LaunchBox**.
-2. Go to Settings and check **Enable Logging**.
-3. Quit LaunchPass and restart it again.
-4. Go to Settings and press View (Back) button on the Xbox gamepad.
-5. View the log and notice yellow warning and red error log entries.
-6. Log file is also generated in the local LaunchPass folder on Xbox.
-7. If Platforms will not all appear this may be due to having not sorted your platform list in Launch Box by assigning a Sort # to each platform in the order wished to display them, however, this is not strictly required for normal operation.
-
-## LaunchPass Hanging at start-up
-This has been designed to auto-recover from such faults, by generating new XML using the default files + re-adding the default files.
-* If you remove Background/font files from USB which are being used by LaunchPass in the current config file the App may still hang on rare occasions you will have to delete the LaunchPass folder from USB to fix it, you can also try re-naming the filenames in the config XML filet to a background/font's that do exist.
-* Last resort! delete the LaunchPass folder completely then try-again. (please ensure you keep a backup)
-
-## Thumbnail Caching
-- LaunchPass uses its own thumbnail caching system, so it has explicit control over cached thumbnails and used storage. Native Windows thumbnail caching is **not** used.
-- Cached thumbnails can be deleted by opening the **Settings** page and clicking the **Delete Cache** button.
-- When front box images are to be shown for the first time, they are first cached into a smaller thumbnail for faster loading later. This means when you access platform collections, image loading will be slower until thumbnails are generated.
-- A potential crash exists when there are a large number of systems with huge collections above 2000 in any given playlist/platform collection, it is recommended that for collections above 1500, you split them up into playlists with appropriate names _(example: Gameboy 1, Gameboy 2)._ 
-_This specifically applies to total titles while displaying the full collection of that platform/playlist._
+1. Make sure you have a content library setup on you USB using [LaunchBox](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-LaunchBox).
+2. Make sure your USB is connected to you Xbox and has all permissions needed.
+3. Check your LaunchBox content library/data has become corrupt, you can check this by opening LaunchBox on your pc and A error will pop up asking you to restore from a backup.
+4. If Platforms/Playlist do not all appear this may be due to having not sorted your platform list in Launch Box by assigning a Sort Order # to each platform in the order wished to display them [Sort Title Video](https://www.youtube.com/watch?v=JHXT0xHFBk0)
 
 ## Platform/Playlist Won't Display
 _Here are some things to try._
@@ -42,4 +26,17 @@ To do this edit the playlist and make sure to include it into a parent, and incl
 
 <img src="https://github.com/Misunderstood-Wookiee/LaunchPass/assets/22002023/4b8cbb30-cdd3-427d-b604-cebbd0345854" width="500">
 <img src="https://github.com/Misunderstood-Wookiee/LaunchPass/assets/22002023/7b51ad7c-3c3b-4632-8848-42a75440e690" width="500">
+
+## LaunchPass Hanging at start-up
+1. Make sure you have sort order set to all platforms and playlists.
+2. Check LaunchBox Data is corrupt. 
+3. Try delete the LaunchPassUserSettings.xml and LaunchPass.xml from your USB and restart LaunchPass.
+
+## Thumbnail Caching
+- LaunchPass uses its own thumbnail caching system, so it has explicit control over cached thumbnails and used storage. Native Windows thumbnail caching is **not** used.
+- Cached thumbnails can be deleted by opening the **Settings** page and clicking the **Delete Cache** button.
+- When front box images are to be shown for the first time, they are first cached into a smaller thumbnail for faster loading later. This means when you access platform collections, image loading will be slower until thumbnails are generated.
+- A potential crash exists when there are a large number of systems with huge collections above 2000 in any given playlist/platform collection, it is recommended that for collections above 1500, you split them up into playlists with appropriate names _(example: Gameboy 1, Gameboy 2)._ 
+_This specifically applies to total titles while displaying the full collection of that platform/playlist._
+
 
