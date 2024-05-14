@@ -39,4 +39,6 @@ To do this edit the playlist and make sure to include it into a parent, and incl
 - A potential crash exists when there are a large number of systems with huge collections above 2000 in any given playlist/platform collection, it is recommended that for collections above 1500, you split them up into playlists with appropriate names _(example: Gameboy 1, Gameboy 2)._ 
 _This specifically applies to total titles while displaying the full collection of that platform/playlist._
 
+## Still need more help
 
+Check out [Basic usage](https://github.com/Misunderstood-Wookiee/LaunchPass/wiki/Basic-Usage),  [Setup LaunchBox](https://github.com/Misunderstood-Wookiee/LaunchPass/wiki/Setup-LaunchBox),  [Video Guides](https://github.com/Misunderstood-Wookiee/LaunchPass/wiki/Video-Guides)  or come join our [Discord](https://dsc.gg/launchpass) for help
