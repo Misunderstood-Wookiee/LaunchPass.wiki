@@ -2,14 +2,18 @@
 ## General Troubleshooting Issues
 If after installation and setup you don't see your content:
 1. Make sure you have a content library setup on you USB using [LaunchBox](https://github.com/Misunderstood-Wookiee/RetroPassUltimate/wiki/Setup-LaunchBox).
-2. Make sure your USB is connected to you Xbox and has all permissions needed.
-3. Check your LaunchBox content library/data has become corrupt, you can check this by opening LaunchBox on your pc and A error will pop up asking you to restore from a backup.
-4. If Platforms/Playlist do not all appear this may be due to having not sorted your platform list in Launch Box by assigning a Sort Order # to each platform in the order wished to display them [Sort Title Video](https://www.youtube.com/watch?v=JHXT0xHFBk0)
+2. Make sure your USB is connected to you Xbox and has all permissions needed [USB Setup Video](https://www.youtube.com/watch?v=peTUb1zbu9A&list=PLGTaokZjTu7hL4PCwaYbNkdLPgQL5NJJ0&index=2&t=1s)
+3. Check your LaunchBox content library/data has become corrupt, you can check this by opening LaunchBox on your pc and an error will pop up asking you to restore from a backup if it is damaged in any way.
+4. If Platforms/Playlist do not all appear this may be due to having not sorted your platform list in Launch Box by assigning a Sort Order # to each platform in the order wished to display them [Sort Title Video](https://www.youtube.com/watch?v=JHXT0xHFBk0) then delete the LaunchPassUserSettings.xml and LaunchPass.xml from your USB and restart LaunchPass.
 
 ## Platform/Playlist Won't Display
 _Here are some things to try._
-* Make sure you are indeed displaying the platform/playlist.
-* Adding a _Sort Title: #_. 
+
+1. Make sure you are indeed displaying the platform/playlist.
+
+2. Adding a _Sort Title: #_. 
+
+3. Try delete the LaunchPassUserSettings.xml and LaunchPass.xml from your USB and restart LaunchPass. 
 
 Edit each your platforms and assign a _Sort Title:_ # (number), the numerical value here will be the order in-which they are displayed.
  
@@ -39,6 +43,11 @@ To do this edit the playlist and make sure to include it into a parent, and incl
 - A potential crash exists when there are a large number of systems with huge collections above 2000 in any given playlist/platform collection, it is recommended that for collections above 1500, you split them up into playlists with appropriate names _(example: Gameboy 1, Gameboy 2)._ 
 _This specifically applies to total titles while displaying the full collection of that platform/playlist._
 
+## Updating & Reinstalling LaunchPass
+* It is recommended to uninstall LaunchPass restart your console then reinstall the app or install the update.
+* If Updating you must delete your LaunchPassUserSettings.xml and LaunchPass.xml from your USB 
+* LaunchPass should always Be set as a App not a Game 
+
 ## Still need more help
 
-Check out [Basic usage](https://github.com/Misunderstood-Wookiee/LaunchPass/wiki/Basic-Usage),  [Setup LaunchBox](https://github.com/Misunderstood-Wookiee/LaunchPass/wiki/Setup-LaunchBox),  [Video Guides](https://github.com/Misunderstood-Wookiee/LaunchPass/wiki/Video-Guides)  or come join our [Discord](https://dsc.gg/launchpass) for help
+Check out [Basic usage](https://github.com/Misunderstood-Wookiee/LaunchPass/wiki/Basic-Usage),  [Setup LaunchBox](https://github.com/Misunderstood-Wookiee/LaunchPass/wiki/Setup-LaunchBox),  [Video Guides](https://github.com/Misunderstood-Wookiee/LaunchPass/wiki/Video-Guides)  or come join our [Discord](https://discord.gg/f82Tr22vRZ) for help
