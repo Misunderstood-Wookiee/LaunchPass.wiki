@@ -46,7 +46,7 @@ _This specifically applies to total titles while displaying the full collection 
 ## Updating & Reinstalling LaunchPass
 * It is recommended to uninstall LaunchPass restart your console then reinstall the app or install the update.
 * If Updating you must delete your LaunchPassUserSettings.xml and LaunchPass.xml from your USB 
-* LaunchPass should always Be set as a App not a Game 
+* LaunchPass should always be set as a App not a Game 
 
 ## Still need more help
 
