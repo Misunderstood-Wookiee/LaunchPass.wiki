@@ -50,4 +50,4 @@ _This specifically applies to total titles while displaying the full collection 
 
 ## Still need more help
 
-Check out [Basic usage](https://github.com/Misunderstood-Wookiee/LaunchPass/wiki/Basic-Usage),  [Setup LaunchBox](https://github.com/Misunderstood-Wookiee/LaunchPass/wiki/Setup-LaunchBox),  [Video Guides](https://github.com/Misunderstood-Wookiee/LaunchPass/wiki/Video-Guides)  or come join our [Discord](https://discord.gg/f82Tr22vRZ) for help
+Check out [Basic usage](https://github.com/Misunderstood-Wookiee/LaunchPass/wiki/Basic-Usage),  [Setup LaunchBox](https://github.com/Misunderstood-Wookiee/LaunchPass/wiki/Setup-LaunchBox),  [Video Guides](https://github.com/Misunderstood-Wookiee/LaunchPass/wiki/Video-Guides)
